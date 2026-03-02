@@ -1,0 +1,32 @@
+Materials paramters: LiHoF4
+j_electronic: 8.0
+i_nuclear: 3.5
+g_factor: 1.25
+a_hyper: 39.0 mK
+unit cell volume: 287.892 Ang^3
+nn_disp [Ang]: [0.000, 2.587, 2.688]
+nn_dist: 3.731 Ang
+nn_theta [rad]: 0.8044
+nn_phi [rad]: 1.5708
+lattice vectors in [Angstrom]:
+  [5.175, 0.000, 0.000]
+  [0.000, 5.175, 0.000]
+  [0.000, 0.000, 10.750]
+spin sites in lattice coordinates:
+  [0.000, 0.500, 0.750]
+  [0.000, 0.000, 0.500]
+  [0.500, 0.000, 0.250]
+  [0.500, 0.500, 0.000]
+spin sites in real space [Angstrom]:
+  [0.000, 2.587, 8.062]
+  [0.000, 0.000, 5.375]
+  [2.587, 0.000, 2.688]
+  [2.587, 2.587, 0.000]
+crystal field coefficients:
+  B_2_0: -0.69606
+  B_4_0: 0.00406035
+  B_4_4c: 0.041763600000000005
+  B_4_4s: 0.0
+  B_6_0: 4.6404000000000005e-06
+  B_6_4c: 0.00081207
+  B_6_4s: 0.0001136898

@@ -1,0 +1,3 @@
+b_ext: [0.  0.  0.4]
+ising_flag: True
+nuclear_flag: True

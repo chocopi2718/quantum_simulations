@@ -1,0 +1,3 @@
+b_ext: [-1.e-07  0.e+00  0.e+00]
+ising_flag: True
+nuclear_flag: False
